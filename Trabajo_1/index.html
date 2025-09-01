@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Arquitectura Cliente - Servidor</title>
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+  <header>
+    <h1>NorescoWeb</h1>
+    <p>Pagina informativa relacionada con arquitectura cliente/servidor</p>
+  </header>
+
+  <!-- Botones de pestañas -->
+  <div class="tabs">
+    <button class="tablink active" onclick="openTab(event, 'significado')">¿Que es?</button>
+    <button class="tablink" onclick="openTab(event, 'diseño')">Diseño centrado en el usuario</button>
+    <button class="tablink" onclick="openTab(event, 'analisis')">Entorno de analisis de requisitos</button>
+    <button class="tablink" onclick="openTab(event, 'referencia')">Referencias</button>
+  </div>
+
+  <!-- Contenido de pestañas -->
+  <div id="significado" class="tab-content" style="display:block;">
+    <h2>¿Que es la arquitectura Cliente - Servidor?</h2>
+    <p>
+      Es uno de los modelos de comunicacion mas usados en protocolos y servicios de internet. Esta compuesto por dos componentes, el proveedor (servidor) y el consumidor (cliente), el primero brinda una serie de servicios bajo petición y el segundo las consume. Por ejemplo, cuando una persona quiere hacer una búsqueda en internet, lo hace desde su navegador (cliente). En el momento de enviar la solicitud, esta viaja a través de diferentes protocolos de comunicación y seguridad hasta llegar al servidor. Allí, el servidor procesa la búsqueda y luego envía la respuesta de vuelta al cliente, para que finalmente el usuario pueda visualizarla en su pantalla.
+    </p>
+    <img src="cliente.jpg" alt="Modelo Cliente/servidor">
+  </div>
+
+  <div id="diseño" class="tab-content">
+    <h2>Concepto</h2>
+    <img src="diseño.jpg" alt="Diseño centrado en el usuario">
+    <p>
+      Se podria decir que es la estrategia para elaborar o construir la parte cliente, que incluye las interfaces, flujos y la experiencia de uso. Esto implica crear interfaces intuitivas y fáciles para todo tipo de usuarios, incluyendo quienes tienen alguna discapacidad, tambien asegurar la accesibilidad para que se puede utilizar en distintos dispositivos, garantarizar que la comunicación sea confiable y rapida para no crear conflicto con la experiencia del usuario.
+      En resumen, lo que se busca es que el backend (servidor) sea capaz de soportar de manera eficiente la interacción fluida en el fronted (cliente) siendo el usuario la pieza fundamental en el desarrollo.
+    </p>
+  </div>
+  <div id="analisis" class="tab-content">
+    <h2>¿Que papel cumple?</h2>
+    <img src="analisis_img.jpg" alt="Analisis de reuisitos">
+    <p>
+      La investigación en el territorio es fundamental para el análisis de requisitos y especificaciones técnicas en programación web, ya que permite comprender de manera más precisa las necesidades reales y la demanda asociada a la misma. Este conocimiento inicial se convierte en la base sobre la cual se construye el proceso de análisis. Además, fomenta la creación de un vínculo entre cliente y desarrollador, en el que las ideas, expectativas y experiencias se traducen en un producto bien definido en papel. A partir de allí, se da paso a la etapa de especificaciones técnicas, en la que el desarrollador asume su rol de transformar dichas necesidades en soluciones concretas y viables dentro del entorno de desarrollo.
+    </p>
+  </div>
+
+  <div id="referencia" class="tab-content tab-content-ref">
+    <h2>Referencias Bibliográficas</h2>
+    <ul>
+      <li>Blog La arquitectura Cliente-Servidor. (2021). https://reactiveprogramming.io/blog/es/estilos-arquitectonicos/cliente-servidor</li>
+      <li>Blog ingranetnetborking. (2019). <i>cliente servidor</i>. https://blog.infranetworking.com/modelo-cliente-servidor/.</li>
+      <li>Granollers, T. (2012).  <i>Diseño de sistemas interactivos centrados en el usuario</i>. Editorial UOC. (Pág. 23 a 49) https://elibro-net.bibliotecavirtual.unad.edu.co/es/ereader/unad/56326?page=24</li>
+    </ul>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 - Página informativa sobre Arquitectura Cliente - by Noresco</p>
+  </footer>
+  <script>
+    function openTab(evt, tabName) { 
+      var i, tabcontent, tablinks; 
+      tabcontent = document.getElementsByClassName("tab-content"); 
+      for (i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].style.display = "none"; 
+      }
+      tablinks = document.getElementsByClassName("tablink"); 
+      for (i = 0; i < tablinks.length; i++) { 
+        tablinks[i].className = tablinks[i].className.replace(" active", ""); 
+      } document.getElementById(tabName).style.display = "block"; 
+    evt.currentTarget.className += " active"; 
+    } 
+  </script>
+</body>
+</html>
+
